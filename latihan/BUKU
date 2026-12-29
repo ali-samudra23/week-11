@@ -1,0 +1,23 @@
+class BUKU {
+    String judul;
+    String penulis;
+    double harga;
+
+    public BUKU(String judul, String penulis, double harga) {
+        this.judul = judul;
+        this.penulis = penulis;
+        this.harga = harga;
+    }
+
+    public void tampil() {
+        System.out.println("Judul   : " + judul);
+        System.out.println("Penulis : " + penulis);
+        System.out.println("Harga   : Rp" + harga);
+    }
+
+    public static void main(String[] args) {
+        BUKU b1 = new BUKU("Berjalan Tanpa Kaki", "Ali samudra", 250000);
+        b1.tampil();
+    }
+}
+    
